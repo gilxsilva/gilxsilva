@@ -15,6 +15,8 @@
   <a href="https://www.linkedin.com/in/gilxsilva/">LinkedIn ↗</a>
   &nbsp;·&nbsp;
   <a href="https://substack.com/@gilxsilva">Substack ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://gilxsilva.github.io/essay-consulting/">College essay help ↗</a>
 </p>
 
 </div>
