@@ -14,7 +14,7 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gilxsilva/">LinkedIn ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://instagram.com/gilxsilva">@gilxsilva</a>
+  <a href="https://substack.com/@gilxsilva">Substack ↗</a>
 </p>
 
 </div>
@@ -52,6 +52,7 @@ Off the record → Rugby · guitar · songwriting
 | 06  | [**portfolio**](https://github.com/gilxsilva/portfolio) · [site ↗](https://portfolio-one-dun-7bqa00r7vk.vercel.app/) | This album as a website: Next.js, TypeScript, Tailwind, and too many commits at 2am |
 | 07  | [**sone**](https://github.com/gilxsilva/sone) · [site ↗](https://sone-tau.vercel.app/) | Bilingual dream exploration with illustrated symbols, sourced associations, and reflective prompts |
 | 08  | [**still-here**](https://github.com/gilxsilva/still-here) · [site ↗](https://still-here-theta-coral.vercel.app/) | What are the odds I die tomorrow? A small probability project with the math explained |
+| Bonus | [**essay-consulting**](https://github.com/gilxsilva/essay-consulting) · [site ↗](https://gilxsilva.github.io/essay-consulting/) | My side gig: one-on-one help with college and scholarship essays, in English or Spanish. Students admitted to Stanford, Brown, UC Berkeley and UCLA |
 
 ### On repeat
 
